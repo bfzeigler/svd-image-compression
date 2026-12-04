@@ -1,2 +1,2 @@
-# svd-image-compression
-Compressing images with the singular value decomposition.
+I took this photo in March of 2026
+Photographer: Bianca Zeigler.
